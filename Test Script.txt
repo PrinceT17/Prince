@@ -1,6 +1,4 @@
 # Ask the user for their name
 name = print("What is your name? ")
 name = input()
-
-# Print a friendly greeting
 print("Hello, " + name + "!")
